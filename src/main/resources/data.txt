@@ -1,0 +1,17 @@
+USER;petro;petro@mail.com
+USER;ivan;wrong_email        # ❌ неправильний email
+
+POST;petro;Hello world!;TEXT
+POST;ivan;photo.jpg;IMAGE
+POST;ivan;;IMAGE             # ❌ пустий content
+
+COMMENT;petro;Nice job!
+COMMENT; ;Empty user         # ❌ пустий username
+
+MESSAGE;petro;ivan;Hello!
+MESSAGE;ivan;petro;Hi!
+MESSAGE;ivan;;No receiver    # ❌ incorrect
+
+REQUEST;petro;ivan;PENDING
+REQUEST;ivan;taras;ACCEPTED
+REQUEST;taras;petro;WRONG    # ❌ UNKNOWN ENUM
